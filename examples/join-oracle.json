@@ -1,0 +1,63 @@
+{
+  "protocol": "synthetic-join-oracle-v1",
+  "asOf": "2026-11-09",
+  "feedPublishedOn": "2026-11-08",
+  "kevCves": ["CVE-2024-1234", "CVE-2024-9999"],
+  "epssRows": [
+    {
+      "cve": "CVE-2024-1234",
+      "epss": "0",
+      "percentile": "0"
+    },
+    {
+      "cve": "CVE-2024-9999",
+      "epss": "0.75",
+      "percentile": "0.99"
+    }
+  ],
+  "findings": [
+    {
+      "asset": "alpha",
+      "cve": "CVE-2024-1234",
+      "expectedKev": "listed",
+      "expectedEpssState": "scored",
+      "expectedEpss": "0"
+    },
+    {
+      "asset": "beta",
+      "cve": "CVE-2024-12345",
+      "expectedKev": "not-listed",
+      "expectedEpssState": "missing",
+      "expectedEpss": null
+    },
+    {
+      "asset": "gamma",
+      "cve": "CVE-2024-9999",
+      "expectedKev": "listed",
+      "expectedEpssState": "scored",
+      "expectedEpss": "0.75"
+    },
+    {
+      "asset": "delta",
+      "cve": "CVE-2024-09999",
+      "expectedKev": "not-listed",
+      "expectedEpssState": "missing",
+      "expectedEpss": null
+    },
+    {
+      "asset": "ALPHA",
+      "cve": "CVE-2024-1234",
+      "expectedKev": "listed",
+      "expectedEpssState": "scored",
+      "expectedEpss": "0"
+    }
+  ],
+  "expectedFilterAssets": {
+    "kevListed": ["ALPHA", "alpha", "gamma"],
+    "minEpssZero": ["ALPHA", "alpha", "gamma"],
+    "minEpssHalf": ["gamma"],
+    "maxAgeOne": ["ALPHA", "alpha", "beta", "delta", "gamma"],
+    "maxAgeZero": []
+  },
+  "limitations": "Synthetic mechanical join oracle only; CVE syntax does not establish asset exposure or existence. No detection accuracy, risk ranking, or real-world applicability labels."
+}
