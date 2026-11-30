@@ -406,3 +406,6 @@ retain its context separately. Review CSV is not a database backup or an
 immutable history export. The PostgreSQL fixture round-trips actual queue
 results through CSV, checking analyst evidence, expired exceptions, feed
 identity, acquisition provenance, zero scores and missing data.
+
+Measured import and queue results, raw worker records and reproduction commands
+are documented in the [benchmark](docs/BENCHMARK.md).

@@ -53,3 +53,24 @@ caches; this is not a cold-cache measurement. No competing workload is
 introduced. The workload uses the CSV row ceiling, not a demonstrated service
 capacity or throughput limit. It does not measure joins against populated feed
 tables, production latency, an SLO, or an improvement against another system.
+
+## Recorded results
+
+Source:
+[CI run 46370445273](https://github.com/sajan69/exposure-queue/actions/runs/46370445273),
+commit `98acc91853a766985ccad70f5837a5e444de646e`, artifact `15353604294`. The
+[complete raw record](../examples/findings-benchmark.json) retains all five
+workers and integer nanoseconds. All workers inserted and verified 1,000 rows in
+ten pages at revision 1; summaries were independently recomputed from the
+artifact. Environment: Node v24.22.3, PostgreSQL 18.7 (Debian 18.7-1.pgdg13+5),
+Linux x64 on a shared Ubuntu GitHub runner.
+
+| Phase               | Minimum ms |  Median ms | Maximum ms |
+| ------------------- | ---------: | ---------: | ---------: |
+| Review              |  23.051506 |  24.183439 |  26.529525 |
+| Confirm             | 568.732240 | 581.854470 | 608.986860 |
+| Complete queue read |  33.022307 |  33.880239 |  35.113782 |
+
+These are bounded synthetic observations, not production capacity estimates.
+Subsequent CI measurements may differ; this record remains attributed to its
+original source run.

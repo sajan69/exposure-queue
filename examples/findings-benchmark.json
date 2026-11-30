@@ -1,0 +1,153 @@
+{
+  "protocol": "findings-queue-v1",
+  "complete": true,
+  "workers": [
+    {
+      "protocol": "findings-queue-v1",
+      "repeat": 0,
+      "complete": true,
+      "workload": {
+        "sha256": "77cbef22d0a937793147984b8974b7e9faf70cccd31a564273f2d4a3b309fd5d",
+        "bytes": 51293,
+        "rows": 1000
+      },
+      "inserted": 1000,
+      "verified": 1000,
+      "pages": 10,
+      "revision": 1,
+      "timingsNs": {
+        "review": 23614313,
+        "confirm": 587572621,
+        "queue": 35113782
+      },
+      "environment": {
+        "node": "v24.22.3",
+        "postgres": "18.7 (Debian 18.7-1.pgdg13+5)",
+        "platform": "linux",
+        "arch": "x64"
+      },
+      "peakRssBytes": 89047040
+    },
+    {
+      "protocol": "findings-queue-v1",
+      "repeat": 1,
+      "complete": true,
+      "workload": {
+        "sha256": "77cbef22d0a937793147984b8974b7e9faf70cccd31a564273f2d4a3b309fd5d",
+        "bytes": 51293,
+        "rows": 1000
+      },
+      "inserted": 1000,
+      "verified": 1000,
+      "pages": 10,
+      "revision": 1,
+      "timingsNs": {
+        "review": 24819616,
+        "confirm": 570238258,
+        "queue": 34016140
+      },
+      "environment": {
+        "node": "v24.22.3",
+        "postgres": "18.7 (Debian 18.7-1.pgdg13+5)",
+        "platform": "linux",
+        "arch": "x64"
+      },
+      "peakRssBytes": 86605824
+    },
+    {
+      "protocol": "findings-queue-v1",
+      "repeat": 2,
+      "complete": true,
+      "workload": {
+        "sha256": "77cbef22d0a937793147984b8974b7e9faf70cccd31a564273f2d4a3b309fd5d",
+        "bytes": 51293,
+        "rows": 1000
+      },
+      "inserted": 1000,
+      "verified": 1000,
+      "pages": 10,
+      "revision": 1,
+      "timingsNs": {
+        "review": 23051506,
+        "confirm": 568732240,
+        "queue": 33022307
+      },
+      "environment": {
+        "node": "v24.22.3",
+        "postgres": "18.7 (Debian 18.7-1.pgdg13+5)",
+        "platform": "linux",
+        "arch": "x64"
+      },
+      "peakRssBytes": 89018368
+    },
+    {
+      "protocol": "findings-queue-v1",
+      "repeat": 3,
+      "complete": true,
+      "workload": {
+        "sha256": "77cbef22d0a937793147984b8974b7e9faf70cccd31a564273f2d4a3b309fd5d",
+        "bytes": 51293,
+        "rows": 1000
+      },
+      "inserted": 1000,
+      "verified": 1000,
+      "pages": 10,
+      "revision": 1,
+      "timingsNs": {
+        "review": 24183439,
+        "confirm": 581854470,
+        "queue": 33880239
+      },
+      "environment": {
+        "node": "v24.22.3",
+        "postgres": "18.7 (Debian 18.7-1.pgdg13+5)",
+        "platform": "linux",
+        "arch": "x64"
+      },
+      "peakRssBytes": 91533312
+    },
+    {
+      "protocol": "findings-queue-v1",
+      "repeat": 4,
+      "complete": true,
+      "workload": {
+        "sha256": "77cbef22d0a937793147984b8974b7e9faf70cccd31a564273f2d4a3b309fd5d",
+        "bytes": 51293,
+        "rows": 1000
+      },
+      "inserted": 1000,
+      "verified": 1000,
+      "pages": 10,
+      "revision": 1,
+      "timingsNs": {
+        "review": 26529525,
+        "confirm": 608986860,
+        "queue": 33263852
+      },
+      "environment": {
+        "node": "v24.22.3",
+        "postgres": "18.7 (Debian 18.7-1.pgdg13+5)",
+        "platform": "linux",
+        "arch": "x64"
+      },
+      "peakRssBytes": 89153536
+    }
+  ],
+  "summary": {
+    "review": {
+      "minNs": 23051506,
+      "medianNs": 24183439,
+      "maxNs": 26529525
+    },
+    "confirm": {
+      "minNs": 568732240,
+      "medianNs": 581854470,
+      "maxNs": 608986860
+    },
+    "queue": {
+      "minNs": 33022307,
+      "medianNs": 33880239,
+      "maxNs": 35113782
+    }
+  }
+}
