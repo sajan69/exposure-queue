@@ -23,6 +23,14 @@ SHA-256, normalized findings, duplicate record numbers, validation issues and
 output may contain asset identifiers; keep it within the authorized workspace.
 No database writes occur.
 
+## Evaluation
+
+The [join evaluation](docs/EVALUATION.md) documents a frozen synthetic fixture,
+its hash, PostgreSQL reproduction command and verified outcomes. It checks exact
+CVE joins, zero versus missing evidence, case-sensitive assets and filter
+boundaries. These mechanical results do not measure real-world exposure or
+threat-detection accuracy.
+
 ## CSV contract
 
 The required header order is:
