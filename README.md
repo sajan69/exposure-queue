@@ -5,9 +5,9 @@ findings against dated CISA KEV and FIRST EPSS snapshots. Import CSV findings,
 filter the PostgreSQL queue, record assignments and review evidence, inspect
 history and export current review records through a React interface.
 
-KEV membership and EPSS scores do not prove that a local asset is affected.
-EPSS is an exploitation probability, not a complete risk score. This service is
-for one trusted local workspace and has no authentication or tenant isolation.
+KEV membership and EPSS scores do not prove that a local asset is affected. EPSS
+is an exploitation probability, not a complete risk score. This service is for
+one trusted local workspace and has no authentication or tenant isolation.
 
 ## Start the web interface
 
@@ -38,12 +38,12 @@ node dist/src/serve.js
 ```
 
 Open `http://127.0.0.1:4100/`. Paste the checked example below, choose its
-review date, review and confirm, then refresh the queue. Without activated feeds,
-evidence is explicitly unavailable. Feed acquisition and activation are separate
-programmatic operations described below; they are not performed by the browser.
-The initializers create tables and are not upgrades for older schemas. Do not
-expose the server through a public proxy. See the [API](docs/API.md) for browser
-review, conflict handling, history and export limits.
+review date, review and confirm, then refresh the queue. Without activated
+feeds, evidence is explicitly unavailable. Feed acquisition and activation are
+separate programmatic operations described below; they are not performed by the
+browser. The initializers create tables and are not upgrades for older schemas.
+Do not expose the server through a public proxy. See the [API](docs/API.md) for
+browser review, conflict handling, history and export limits.
 
 ## Offline CSV preview
 
@@ -119,7 +119,8 @@ Tests cover the checked example, identity collisions, conflicting duplicates,
 invalid dates/enums/identifiers, malformed CSV, BOM/CRLF, UTF-8 and bounds. CI
 runs the tests, TypeScript build, ESLint, Prettier and external documentation
 links on Node.js 24 and 26. These are synthetic mechanical checks, not detection
-accuracy, production capacity or evidence of real asset exposure. The preview command does not save analyst decisions; the web workflow does.
+accuracy, production capacity or evidence of real asset exposure. The preview
+command does not save analyst decisions; the web workflow does.
 
 ## PostgreSQL import service
 
