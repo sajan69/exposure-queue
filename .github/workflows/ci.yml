@@ -46,6 +46,7 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run build:web
       - run: npx playwright install --with-deps chromium
+      - run: npm run build
       - name: Execute documented database initialization
         env:
           DATABASE_URL: ${{ env.TEST_DATABASE_URL }}
