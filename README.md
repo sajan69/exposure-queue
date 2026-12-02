@@ -447,3 +447,6 @@ identity, acquisition provenance, zero scores and missing data.
 
 Measured import and queue results, raw worker records and reproduction commands
 are documented in the [benchmark](docs/BENCHMARK.md).
+
+See [architecture and trust boundary](docs/ARCHITECTURE.md) for data flow,
+transaction coordination and operating limits.

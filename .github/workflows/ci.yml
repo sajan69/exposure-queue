@@ -46,6 +46,19 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run build:web
       - run: npx playwright install --with-deps chromium
+      - name: Execute documented database initialization
+        env:
+          DATABASE_URL: ${{ env.TEST_DATABASE_URL }}
+        run: |
+          node --input-type=module - <<'CHECK'
+          import { readFileSync } from 'node:fs';
+          import { execFileSync } from 'node:child_process';
+          import assert from 'node:assert/strict';
+          const readme = readFileSync('README.md', 'utf8');
+          const match = readme.match(/node --input-type=module - <<'JS'\\n([\\s\\S]*?)\\nJS/);
+          assert.ok(match, 'Documented initialization snippet required');
+          execFileSync(process.execPath, ['--input-type=module'], { input: match[1], stdio: ['pipe', 'inherit', 'inherit'] });
+          CHECK
       - run: npm run test:db
 
   benchmark:
