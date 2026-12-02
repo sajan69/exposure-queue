@@ -55,7 +55,10 @@ jobs:
           import { execFileSync } from 'node:child_process';
           import assert from 'node:assert/strict';
           const readme = readFileSync('README.md', 'utf8');
-          const match = readme.match(/node --input-type=module - <<'JS'\\n([\\s\\S]*?)\\nJS/);
+          const lines = readme.split(String.fromCharCode(10));
+          const start = lines.indexOf("node --input-type=module - <<'JS'");
+          const end = lines.indexOf('JS', start + 1);
+          const match = start >= 0 && end > start ? [null, lines.slice(start + 1, end).join(String.fromCharCode(10))] : null;
           assert.ok(match, 'Documented initialization snippet required');
           execFileSync(process.execPath, ['--input-type=module'], { input: match[1], stdio: ['pipe', 'inherit', 'inherit'] });
           CHECK
